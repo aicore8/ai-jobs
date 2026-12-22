@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.7](https://github.com/aicore8/ai-jobs/compare/v0.1.6...v0.1.7) (2026-12-22)
+
+
+### Documentation
+
+* menus, prompts and progress come from ai-lib ([e5052d1](https://github.com/aicore8/ai-jobs/commit/e5052d18c7563f45406bc7c0d06bc14f93f01229))
+* **rules:** match the note to the current code ([a74e7a7](https://github.com/aicore8/ai-jobs/commit/a74e7a7b84da5371b37a261d972c003f2415b261))
+
 ## [0.1.6](https://github.com/aicore8/ai-jobs/compare/v0.1.5...v0.1.6) (2026-11-18)
 
 
